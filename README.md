@@ -6,7 +6,7 @@
 
 《时光餐厅》的非官方功能模组，将雇员工作时长、喂食续期、保安体力补充和在售菜品补充放在同一个设置面板，方便提前安排员工工作与营业库存。
 
-**当前版本：1.1.4** · [Steam创意工坊订阅（推荐）](https://steamcommunity.com/sharedfiles/filedetails/?id=3836622282) · [GitHub手动下载（备选）](https://github.com/SiH-zh/Time-Restaurant-Manager/releases/tag/v1.1.4) · [历史版本](https://github.com/SiH-zh/Time-Restaurant-Manager/releases) · [游戏Steam商店](https://store.steampowered.com/app/4399360/?l=schinese) · [MIT许可证中文对照](LICENSE.zh-CN.md)
+**当前版本：1.1.4** · [Steam创意工坊订阅（推荐）](https://steamcommunity.com/sharedfiles/filedetails/?id=3836622282) · [GitHub手动下载（备选）](https://github.com/SiH-zh/Time-Restaurant-Manager/releases/tag/v1.1.4) · [历史版本](https://github.com/SiH-zh/Time-Restaurant-Manager/releases) · [游戏Steam商店](https://store.steampowered.com/app/4399360/?l=schinese) · [MITNC-1.0 中文对照](LICENSE.zh-CN.md)
 
 日常使用优先订阅工坊版；GitHub提供源码、完整版本记录和备选手动安装包。旧版本使用“雇员关怀”名称，当前统一显示“餐厅管家”，内部目录仍为 `EmployeeCare`，升级保留原设置。
 
@@ -112,7 +112,9 @@ docs/versions/        每个历史版本的详情
 
 ## 许可证与相关项目
 
-本项目自行编写的代码、中文文档和原创暖心餐钟图标采用[MIT许可证](LICENSE)，附[中文对照](LICENSE.zh-CN.md)。游戏与第三方内容不在此授权范围内，见[第三方说明](第三方说明.md)。
+本项目自行编写的代码、中文文档和原创暖心餐钟图标采用 [MITNC-1.0](LICENSE)，附[中文对照](LICENSE.zh-CN.md)。游戏与第三方内容的权利见[第三方说明](第三方说明.md)。
+
+已发布版本的许可见对应版本附带的许可证。
 
 - [《时光餐厅》游戏Steam商店](https://store.steampowered.com/app/4399360/?l=schinese)
 - [餐厅管家Steam创意工坊（推荐安装）](https://steamcommunity.com/sharedfiles/filedetails/?id=3836622282)
